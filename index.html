@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI HR-Tech M&A Landscape — Q2 2026</title>
+<meta name="description" content="Independent screen of 35 private AI HR-tech companies across the US, Europe, Singapore/SEA, and MENA. Aggregate view only — names withheld.">
+
+<!-- Open Graph (LinkedIn / social preview) -->
+<meta property="og:title" content="AI HR-Tech M&A Landscape — Q2 2026">
+<meta property="og:description" content="Independent screen of 35 private AI HR-tech companies across four regions. Aggregate view, names withheld.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  :root {
+    --bg: #FAFAF7;
+    --surface: #FFFFFF;
+    --surface-2: #F3F1EA;
+    --border: rgba(0,0,0,0.08);
+    --text: #1C1B17;
+    --text-2: #5F5E5A;
+    --text-3: #888780;
+    --accent: #1F4E78;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .container { max-width: 1080px; margin: 0 auto; padding: 32px 24px 48px; }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    margin: 0 0 6px;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+  .sub {
+    font-size: 15px;
+    color: var(--text-2);
+    margin: 0;
+    max-width: 720px;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .kpi {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 18px 16px;
+  }
+  .kpi-label { font-size: 11px; color: var(--text-2); margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .kpi-value { font-size: 32px; font-weight: 600; color: var(--text); margin: 0; line-height: 1; letter-spacing: -0.02em; }
+  .kpi-sub { font-size: 13px; color: var(--text-2); font-weight: 400; margin-left: 2px; }
+  .chart-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .card-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    margin: 0 0 4px;
+  }
+  .card-title {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0 0 16px;
+    color: var(--text);
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: var(--text-2);
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .legend-dot { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+  .chart-wrap { position: relative; width: 100%; }
+  .h-220 { height: 220px; }
+  .h-260 { height: 260px; }
+  .h-230 { height: 230px; }
+  .h-240 { height: 240px; }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin: 24px 0 24px;
+  }
+  .footer-card { background: var(--surface-2); border-radius: 10px; padding: 14px 16px; }
+  .footer-card-label { font-size: 11px; color: var(--text-2); margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .footer-card-value { font-size: 14px; font-weight: 500; margin: 0; line-height: 1.45; color: var(--text); }
+  .meta-line {
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    font-size: 12px;
+    color: var(--text-3);
+    line-height: 1.5;
+  }
+  .badge-row { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 100px;
+    background: var(--surface-2);
+    color: var(--text-2);
+    font-weight: 500;
+    border: 1px solid var(--border);
+  }
+
+  @media (max-width: 720px) {
+    .container { padding: 24px 16px; }
+    h1 { font-size: 24px; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .chart-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .kpi-value { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <p class="eyebrow">M&amp;A pipeline analysis · Q2 2026</p>
+    <h1>AI HR-tech acquisition landscape</h1>
+    <p class="sub">Independent screen of private AI HR-tech companies for tuck-in M&amp;A. Aggregate view only — company names, founders, financials and investor data withheld for confidentiality.</p>
+  </header>
+
+  <div class="badge-row">
+    <span class="badge">35 companies screened</span>
+    <span class="badge">4 regions</span>
+    <span class="badge">SaaS only</span>
+    <span class="badge">Private · not acquired</span>
+    <span class="badge">0-50 employees</span>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi">
+      <p class="kpi-label">Companies screened</p>
+      <p class="kpi-value">35</p>
+    </div>
+    <div class="kpi">
+      <p class="kpi-label">Regions covered</p>
+      <p class="kpi-value">4</p>
+    </div>
+    <div class="kpi">
+      <p class="kpi-label">Priority-1 targets</p>
+      <p class="kpi-value">8</p>
+    </div>
+    <div class="kpi">
+      <p class="kpi-label">Avg fit (P1+P2)</p>
+      <p class="kpi-value">8.6<span class="kpi-sub">/10</span></p>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <div class="card">
+      <p class="card-eyebrow">Funnel</p>
+      <h3 class="card-title">Pipeline by priority</h3>
+      <div class="legend">
+        <span class="legend-item"><span class="legend-dot" style="background:#639922"></span>P1 Strong Buy · 8</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#BA7517"></span>P2 Active Diligence · 10</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#D85A30"></span>P3 Selective · 9</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#888780"></span>P4 Watch-list · 5</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#A32D2D"></span>P5 Out of scope · 3</span>
+      </div>
+      <div class="chart-wrap h-240">
+        <canvas id="priChart" role="img" aria-label="Donut chart showing pipeline by priority"></canvas>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-eyebrow">Geography</p>
+      <h3 class="card-title">Companies by region</h3>
+      <div class="chart-wrap h-260">
+        <canvas id="geoChart" role="img" aria-label="Bar chart showing companies by region"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <div class="card">
+      <p class="card-eyebrow">Stage mix</p>
+      <h3 class="card-title">Funding stage</h3>
+      <div class="chart-wrap h-230">
+        <canvas id="stgChart" role="img" aria-label="Bar chart of funding stages"></canvas>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-eyebrow">Product mix</p>
+      <h3 class="card-title">Category breakdown</h3>
+      <div class="chart-wrap h-230">
+        <canvas id="catChart" role="img" aria-label="Horizontal bar chart of product categories"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top: 18px;">
+    <p class="card-eyebrow">Quality signal</p>
+    <h3 class="card-title">Strategic fit score distribution</h3>
+    <div class="chart-wrap h-220">
+      <canvas id="fitChart" role="img" aria-label="Histogram of strategic fit scores across all 35 companies"></canvas>
+    </div>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-card">
+      <p class="footer-card-label">Inclusion filter</p>
+      <p class="footer-card-value">SaaS only · 0-50 employees · private · not acquired</p>
+    </div>
+    <div class="footer-card">
+      <p class="footer-card-label">Budget framing</p>
+      <p class="footer-card-value">Tuck-in scale · cheaper preferred where fit holds</p>
+    </div>
+    <div class="footer-card">
+      <p class="footer-card-label">Scoring rubric</p>
+      <p class="footer-card-value">Product fit · AI maturity · roll-up · IP · risk</p>
+    </div>
+  </div>
+
+  <p class="meta-line">
+    Aggregate view only. Company names, founders, financials and investor data deliberately withheld for confidentiality.
+    Sources cross-checked: Crunchbase, PitchBook, LinkedIn, Tracxn, Y Combinator directory, EU-Startups, TechCrunch, company press releases.
+    Refresh cadence: quarterly. Hover charts for tooltips.
+  </p>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+  Chart.defaults.font.family = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = '#5F5E5A';
+
+  // Donut — Pipeline by priority
+  new Chart(document.getElementById('priChart'), {
+    type: 'doughnut',
+    data: {
+      labels: ['P1 Strong Buy', 'P2 Active Diligence', 'P3 Selective', 'P4 Watch-list', 'P5 Out of scope'],
+      datasets: [{
+        data: [8, 10, 9, 5, 3],
+        backgroundColor: ['#639922', '#BA7517', '#D85A30', '#888780', '#A32D2D'],
+        borderWidth: 2,
+        borderColor: '#FFFFFF'
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      cutout: '62%',
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1C1B17',
+          padding: 10,
+          titleFont: { size: 13, weight: '500' },
+          bodyFont: { size: 12 },
+          callbacks: {
+            label: function(ctx) {
+              const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+              const pct = ((ctx.parsed / total) * 100).toFixed(1);
+              return ctx.parsed + ' companies (' + pct + '%)';
+            }
+          }
+        }
+      }
+    }
+  });
+
+  // Bar — Geography
+  new Chart(document.getElementById('geoChart'), {
+    type: 'bar',
+    data: {
+      labels: ['Europe (UK/EU)', 'Singapore / SEA', 'USA', 'MENA', 'Other Asia'],
+      datasets: [{
+        label: 'Companies',
+        data: [11, 9, 9, 4, 2],
+        backgroundColor: '#185FA5',
+        borderRadius: 4,
+        borderSkipped: false
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1C1B17',
+          padding: 10,
+          callbacks: { label: (ctx) => ctx.parsed.x + ' companies' }
+        }
+      },
+      scales: {
+        x: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.06)' }, ticks: { stepSize: 2 } },
+        y: { grid: { display: false } }
+      }
+    }
+  });
+
+  // Bar — Funding stage
+  new Chart(document.getElementById('stgChart'), {
+    type: 'bar',
+    data: {
+      labels: ['Bootstrapped', 'Pre-seed', 'Seed', 'Series A', 'Series B+', 'Benchmark'],
+      datasets: [{
+        label: 'Companies',
+        data: [4, 4, 14, 7, 3, 3],
+        backgroundColor: '#0F6E56',
+        borderRadius: 4,
+        borderSkipped: false
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1C1B17',
+          padding: 10,
+          callbacks: { label: (ctx) => ctx.parsed.y + ' companies' }
+        }
+      },
+      scales: {
+        x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 30 } },
+        y: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.06)' }, ticks: { stepSize: 2 } }
+      }
+    }
+  });
+
+  // Bar — Category mix
+  new Chart(document.getElementById('catChart'), {
+    type: 'bar',
+    data: {
+      labels: ['ATS / Recruitment OS', 'AI sourcing & matching', 'AI video interviewing', 'AI voice / chat agents', 'AI assessment', 'BGV / compliance'],
+      datasets: [{
+        label: 'Companies',
+        data: [9, 8, 6, 5, 4, 3],
+        backgroundColor: '#534AB7',
+        borderRadius: 4,
+        borderSkipped: false
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1C1B17',
+          padding: 10,
+          callbacks: { label: (ctx) => ctx.parsed.x + ' companies' }
+        }
+      },
+      scales: {
+        x: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.06)' }, ticks: { stepSize: 2 } },
+        y: { grid: { display: false } }
+      }
+    }
+  });
+
+  // Bar — Fit score histogram
+  new Chart(document.getElementById('fitChart'), {
+    type: 'bar',
+    data: {
+      labels: ['4', '5', '6', '7', '8', '9', '10'],
+      datasets: [{
+        label: 'Companies',
+        data: [1, 1, 4, 7, 9, 12, 1],
+        backgroundColor: ['#A32D2D','#A32D2D','#BA7517','#BA7517','#3B6D11','#3B6D11','#0F6E56'],
+        borderRadius: 4,
+        borderSkipped: false
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1C1B17',
+          padding: 10,
+          callbacks: { label: (ctx) => ctx.parsed.y + ' company(s) with fit ' + ctx.label + '/10' }
+        }
+      },
+      scales: {
+        x: { title: { display: true, text: 'Strategic fit score (0-10)' }, grid: { display: false } },
+        y: { beginAtZero: true, grid: { color: 'rgba(0,0,0,0.06)' }, ticks: { stepSize: 2 } }
+      }
+    }
+  });
+</script>
+
+</body>
+</html>
